@@ -20,3 +20,6 @@ Er zijn twee verschillende functies in React: class en functional component. De 
 * Ondersteun geen constructor
 * HTML-elementen retourneren of niets
 * Ondersteuning Reageren 16.8 haken
+
+## CMS
+Voor het CMS heb ik Hygraph (oftewel GraphQL) gebruikt.
