@@ -1,5 +1,5 @@
 ## Bouwen
-Er zijn twee verschillende functies in React: class en functional component. De functional component heeft minder code en is makkelijker om te begrijpen.
+Er zijn twee verschillende functies in React: class en functional component. De functional component heeft minder code en is makkelijker om te begrijpen. Verder moet ik ook letten op het gebruik van camelCase.
 
 ### Hier zijn alle verschillen tussen class en functional components
 **Class components:**
